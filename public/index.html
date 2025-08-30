@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Salon Lux — Professional Salon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Salon Lux</h1>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn-primary mobile-book" id="mobileBook">Book Now</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h2>Relax. Refresh. Reimagine.</h2>
+          <p>Professional haircuts, styling, and beauty services tailored for you.</p>
+          <div class="hero-ctas">
+            <a class="btn-primary" href="#booking">Book Appointment</a>
+            <a class="btn-ghost" href="#services">View Services</a>
+          </div>
+        </div>
+        <img src="image/haircut.jpeg" alt="Salon" class="hero-img"  />
+      </div>
+    </section>
+ 
+    <section id="services" class="container services">
+      <h3>Our Services</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Haircut & Styling</h4>
+          <p>Expert cuts, blowouts and styling for every look.</p>
+          <p class="price">From NPR 600</p>
+        </article>
+        <article class="card">
+          <h4>Coloring</h4>
+          <p>Highlights, full color, balayage with premium products.</p>
+          <p class="price">From NPR 2,000</p>
+        </article>
+        <article class="card">
+          <h4>Beauty & Makeup</h4>
+          <p>Event makeup, bridal packages and grooming.</p>
+          <p class="price">From NPR 1,500</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <h3>Gallery</h3>
+      <div class="grid">
+        <img src="image/main.jpg" alt="Style 1" />
+        <img src="image/lady haircut.jpg" alt="Style 2" />
+        <img src="image/makeupp.jpg" alt="Style 3" />
+      </div>
+    </section>
+
+    <section id="booking" class="container booking">
+      <h3>Book an Appointment</h3>
+      <form id="bookingForm" class="form">
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" required pattern="[0-9+()\-\s]{6,}" />
+        </div>
+        <div class="form-row">
+          <label for="service">Service</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Haircut & Styling</option>
+            <option>Coloring</option>
+            <option>Beauty & Makeup</option>
+          </select>
+        </div>
+        <div class="form-row split">
+          <div>
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required />
+          </div>
+          <div>
+            <label for="time">Time</label>
+            <input type="time" id="time" name="time" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="notes">Notes (optional)</label>
+          <textarea id="notes" name="notes" rows="3"></textarea>
+        </div>
+
+        <div class="form-row">
+          <button type="submit" class="btn-primary">Confirm Booking</button>
+        </div>
+      </form>
+      <div id="bookingMessage" class="booking-message" aria-live="polite"></div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact</h3>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Address:</strong> Thamel, Kathmandu</p>
+          <p><strong>Phone:</strong> +977-1-XXXXXXX</p>
+          <p><strong>Hours:</strong> Mon–Sat 9:00–19:00</p>
+        </div>
+        <div>
+          <iframe title="map" src="https://www.google.com/maps/embed?pb=" style="border:0" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Salon Lux — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
